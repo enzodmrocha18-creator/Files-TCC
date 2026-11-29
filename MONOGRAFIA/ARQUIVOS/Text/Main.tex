@@ -1,4 +1,5 @@
 
+
 \documentclass[12pt,openright,oneside,a4paper,portuguese,brazil]{abntex2}
 
 
@@ -9,8 +10,8 @@
 
 \usepackage{amsmath}
 \usepackage{amssymb}
-\usepackage{booktabs}          % \toprule \midrule \bottomrule
-\usepackage{multirow}          % células que ocupam várias linhas (Tabela 4.1)
+\usepackage{booktabs}         
+\usepackage{multirow}        
 \usepackage[flushleft]{threeparttable}
 \usepackage{float}
 
@@ -29,7 +30,6 @@
 
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{3}
-
 
 \cftsetindents{chapter}{3em}{2em}
 \cftsetindents{section}{5em}{2em}
@@ -57,8 +57,7 @@
   {\sffamily\bfseries\normalsize}{\thesubsubsection}{1em}{}
 
 \usepackage{graphicx}
-\graphicspath{{./}{graficos/}{figuras/}}  % procura as figuras na raiz e nessas pastas
-
+\graphicspath{{./}{graficos/}{figuras/}} 
 
 \hypersetup{
   pdftitle={Dinâmica inflacionária brasileira: choques de commodities, inflação importada e o papel do câmbio},
@@ -72,7 +71,7 @@
   urlcolor=blue
 }
 
-% Título do sumário
+
 \makeatletter
 \renewcommand{\tableofcontents}{%
   \chapter*{SUMÁRIO}
@@ -128,7 +127,7 @@ Declaro que o presente trabalho é de minha autoria e que não recorri, para rea
 
 \vspace{60pt}
 
-% A data precisa ser posterior ao término da amostra (maio de 2026).
+
 Rio de Janeiro, setembro de 2026
 
 \flushleft
@@ -187,7 +186,6 @@ cambial. IPCA. VAR.
 
 \newpage
 
-
 \section*{Abstract}
 \begin{otherlanguage*}{english}
 \justifying
@@ -219,14 +217,12 @@ pass-through. IPCA. VAR.
 \end{otherlanguage*}
 
 
-
 \sffamily
 \tableofcontents
 
 \rmfamily
 
 
-%=======================================================================
 \textual
 
 \chapter{Introdução}
@@ -252,15 +248,17 @@ comprometido com metas anunciadas de antemão ajuda a coordenar as expectativas
 dos agentes, o que contribui para um cenário inflacionário mais estável.
 
 Ainda assim, a estabilidade não tornou o país imune a choques. A crise fiscal e
-cambial de 2015 e 2016 levou o IPCA a patamares próximos de dez por cento, os
+cambial de 2015 e 2016 levou a variação do IPCA em doze meses a patamares
+próximos de dez por cento, os
 maiores desde 2002 \cite{ibge_ipca}. Mais recentemente, o choque de 2021 e 2022,
 agravado pela desorganização das cadeias globais de suprimento e pela guerra na
 Ucrânia, recolocou o tema no centro do debate. O descumprimento das metas levou
-o Banco Central a enviar Cartas Abertas em 2021, 2022 e 2024, atribuindo parcela
+o presidente do Banco Central a enviar Cartas Abertas ao ministro responsável
+pela área econômica em 2021, 2022 e 2024, atribuindo parcela
 importante do desvio à combinação de choques de commodities, depreciação cambial
 e inflação importada. Em 2021, quando o IPCA fechou em 10,06\% contra meta de
-3,75\%, a inflação importada respondeu por 4,38 p.p.\ do desvio total de 6,31
-p.p.\ \cite{bcb2022carta}.\footnote{Na decomposição apresentada pela autoridade
+3,75\%, a inflação importada respondeu, segundo o Banco Central do Brasil, por
+4,38 p.p.\ do desvio total de 6,31 p.p.\ \cite{bcb2022carta}.\footnote{Na decomposição apresentada pela autoridade
 monetária, a inflação importada responde por cerca de 69\% do desvio, sendo os
 principais componentes o preço do petróleo (2,95 p.p.), os demais preços de
 commodities medidos pelo IC-Br (0,71 p.p.) e a taxa de câmbio (0,44 p.p.). Os
@@ -272,7 +270,7 @@ p.p.).}
 Nesse quadro, o preço internacional de commodities aparece como um dos
 principais canais de transmissão de pressões inflacionárias para a economia
 brasileira. O país exporta sobretudo produtos primários e depende de insumos
-cotados em mercados internacionais, o que o deixa exposto a choques externos de
+importados cotados em mercados internacionais, o que o deixa exposto a choques externos de
 preços. Variações nas cotações de petróleo, grãos e metais elevam custos de
 produção, pressionam a taxa de câmbio e chegam aos preços ao consumidor
 \cite{carrarabarros2019}.
@@ -404,7 +402,8 @@ o preço estável no país de destino. Esse comportamento é chamado de
 
 A intensidade do comportamento varia com o tipo de bem. Em mercados de bens
 homogêneos, como as commodities agrícolas, metálicas e energéticas, a arbitragem
-internacional impõe um preço único e o repasse é praticamente completo. Em bens
+internacional tende a limitar as diferenças de preços e a favorecer um repasse
+mais elevado. Em bens
 manufaturados diferenciados, com marca e canal de distribuição próprios, o
 exportador tem mais espaço para ajustar margens, e o repasse é menor.
 
@@ -683,12 +682,14 @@ Para o caso brasileiro, as principais referências sobre o período continuam
 sendo os documentos da própria autoridade monetária. As Cartas Abertas de 2021,
 2022 e 2024 atribuem parcela relevante do desvio em relação à meta à combinação
 de choques de commodities, depreciação cambial e inflação importada. Na Carta de
-2021, a inflação importada responde por 4,38 p.p. de um desvio total de 6,31
-p.p. \cite{bcb2022carta}.
+2021, a inflação importada responde, segundo o Banco Central do Brasil, por
+4,38 p.p. de um desvio total de 6,31 p.p. \cite{bcb2022carta}.
 
 Essa literatura, no entanto, foi produzida sobretudo para economias avançadas,
-grandes e importadoras líquidas de commodities. Nelas, uma alta de preços internacionais é sempre inflacionária, e a taxa de
-câmbio não aparece como canal próprio de transmissão. Para uma economia que também exporta
+grandes e importadoras líquidas de commodities. Nessas economias, aumentos dos
+preços internacionais de commodities tendem a exercer pressões inflacionárias,
+sem que o canal cambial necessariamente apresente o mesmo papel amortecedor
+observado em países exportadores desses produtos. Para uma economia que também exporta
 commodities, com câmbio flutuante e sujeita a variações na aversão a risco
 global, o mesmo choque tem efeito ambíguo sobre a moeda e, por essa via, sobre
 os preços internos.
@@ -1289,7 +1290,6 @@ recente, mas todas condicionam a leitura dos resultados apresentados no
 Capítulo~\ref{cap:resultados}.
 
 
-
 \chapter{Resultados}
 \label{cap:resultados}
 
@@ -1562,9 +1562,11 @@ mais variância do IPCA mesmo tendo efeito menor por unidade. Os dois resultados
 são complementares, e não contraditórios.
 
 A maior parte da variância continua sendo explicada pelo próprio choque de
-inflação, $66{,}3\%$ em doze meses. Isso não indica falha do modelo. Reflete a inércia inflacionária e o fato de
-que boa parte da variação do IPCA vem de fatores próprios, como preços
-administrados e choques setoriais, que o sistema não modela em separado.
+inflação, $66{,}3\%$ em doze meses. Isso não indica falha do modelo. Indica que
+uma parcela expressiva da variância do erro de previsão do IPCA é atribuída a
+inovações próprias da equação de inflação, que podem refletir choques domésticos
+e setoriais, como preços administrados, não identificados separadamente pelo
+modelo.
 
 Os testes de causalidade de Granger, na Tabela~\ref{tab:granger}, apontam na
 mesma direção.
@@ -1875,13 +1877,9 @@ três ficaram fora do escopo deste trabalho, mas nenhum deles é difícil de
 implementar a partir do que já está feito.
 
 
-%=======================================================================
-% REFERÊNCIAS
-%=======================================================================
 \cleardoublepage
 \markboth{Referências}{}
 \bibliography{references}
-
 
 
 \begin{apendicesenv}
